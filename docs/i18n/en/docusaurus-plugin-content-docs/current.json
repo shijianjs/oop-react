@@ -3,12 +3,20 @@
     "message": "Next",
     "description": "The label for version current"
   },
-  "sidebar.guide.category.指南": {
+  "sidebar.userGuide.category.指南": {
     "message": "Guides",
-    "description": "The label for category '指南' in sidebar 'guide'"
+    "description": "The label for category '指南' in sidebar 'userGuide'"
   },
-  "sidebar.guide.category.React 写法对照": {
+  "sidebar.userGuide.category.指南.link.generated-index.description": {
+    "message": "Learn the object model by topic: object graphs, state, render methods, async, complex components, error handling and global configuration.",
+    "description": "The generated-index page description for category '指南' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.React 写法对照": {
     "message": "React compared",
-    "description": "The label for category 'React 写法对照' in sidebar 'guide'"
+    "description": "The label for category 'React 写法对照' in sidebar 'userGuide'"
+  },
+  "sidebar.userGuide.category.React 写法对照.link.generated-index.description": {
+    "message": "Official React hooks mapped one by one to the object-graph approach, with both versions on every page.",
+    "description": "The generated-index page description for category 'React 写法对照' in sidebar 'userGuide'"
   }
 }

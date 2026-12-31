@@ -7,9 +7,13 @@
     "message": "oop-react",
     "description": "The alt text of navbar logo"
   },
-  "item.label.文档": {
-    "message": "Docs",
-    "description": "Navbar item with label 文档"
+  "item.label.用户指南": {
+    "message": "User guide",
+    "description": "Navbar item with label 用户指南"
+  },
+  "item.label.开发指南": {
+    "message": "Development",
+    "description": "Navbar item with label 开发指南"
   },
   "item.label.演示": {
     "message": "Demo",

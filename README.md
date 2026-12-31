@@ -69,6 +69,8 @@ pnpm site        # 构建 Pages 产物到 docs/build（站点在根，演示在 
 
 `SITE_BASE` 决定部署路径（默认 `/`，Pages 上是 `/oop-react/`），`SITE_URL` 决定 sitemap 里的站点地址。
 
+更完整的开发指南见[文档站](https://shijianjs.github.io/oop-react/development/quick-start)。
+
 ## 许可
 
 MIT

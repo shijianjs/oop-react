@@ -70,6 +70,8 @@ pnpm site        # build the Pages artifact into docs/build (site at the root, d
 ```
 
 `SITE_BASE` sets the deployment path (default `/`, `/oop-react/` on Pages) and `SITE_URL` the origin the sitemap
+
+See the [development guide](https://shijianjs.github.io/oop-react/en/development/quick-start) for the full setup, testing and release notes.
 advertises.
 
 ## License

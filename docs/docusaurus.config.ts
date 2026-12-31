@@ -138,9 +138,15 @@ const config: Config = {
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'guide',
+          sidebarId: 'userGuide',
           position: 'left',
-          label: '文档',
+          label: '用户指南',
+        },
+        {
+          type: 'docSidebar',
+          sidebarId: 'development',
+          position: 'left',
+          label: '开发指南',
         },
         {
           href: demoHref,
@@ -167,6 +173,7 @@ const config: Config = {
             {label: '它解决什么', to: '/intro'},
             {label: '快速开始', to: '/getting-started'},
             {label: 'API', to: '/api'},
+            {label: '开发指南', to: '/development/quick-start'},
           ],
         },
         {

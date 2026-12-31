@@ -34,5 +34,9 @@
   "copyright": {
     "message": "Copyright © 2026 shijianjs. MIT licensed.",
     "description": "The footer copyright"
+  },
+  "link.item.label.开发指南": {
+    "message": "Development guide",
+    "description": "The label of footer link with label=开发指南 linking to /development/quick-start"
   }
 }
